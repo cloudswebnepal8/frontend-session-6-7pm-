@@ -1,0 +1,67 @@
+h1{
+    color: red;
+
+    /* trxt alignment  */
+    /* left,roght,center ,justify */
+    text-align: center;
+    /* text decoration  */
+    /* text-decoration-line: underline;
+    text-decoration-color: aqua;
+    text-decoration-thickness: 4px;
+    text-decoration-style: dashed; */
+
+    /* shorthand property of decoration  */
+    text-decoration: underline rgb(5, 214, 75) 4px solid;
+
+    /* text transformatio  */
+    text-transform: capitalize;
+}
+p{
+    /* font-family: 'Times New Roman', Times, serif; */
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    font-style: oblique;
+
+    /* text spacing  */
+    /* text-indent: 20px; */
+    /* letter-spacing: 10px; */
+    /* word-spacing: 5px;
+    line-height: 40px; */
+    padding: 10px;
+}
+*{
+    margin: 0;
+}
+
+div{
+
+    /* border  */
+
+    /* border-width: 2px;
+    border-style: solid;
+    text-align: center;
+    border-color: red; */
+    /* border: 2px solid red;  */
+    /* border-left-width: 2px;
+    border-left-style: solid;
+    border-left-color: red; */
+
+    border-radius: 6px;
+
+    /* border-right: 2px solid green; */
+    border: 2px solid greenyellow;
+    /* text-align: center; */
+
+    /* margin padding  */
+    padding: 20px;
+    /* padding-left: 100px;
+    padding-top: 20px; */
+    margin: 40px;
+    /* margin-top: 100px; */
+
+}

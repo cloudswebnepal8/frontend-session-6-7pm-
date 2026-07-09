@@ -1,0 +1,36 @@
+/* display property in css   */
+*{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    background-color: red;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+    height: 200px;
+    width: 90px;
+    /* width: 50px; */
+
+    /* display: none; */
+    /* height: 600px; */
+}
+.container{
+    /* display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-evenly;
+    align-content: center;
+    height: 100vh; */
+    /* flex-direction: row; */
+
+    font-size: 200px;
+}
+h1,p{
+    /* em unit  works relative to the parent font size  */
+    /* rem unit  works relative to the  font size of root html tag  */
+    /* they are relative units and are responsive  */
+    
+    font-size: 2rem;
+}
+

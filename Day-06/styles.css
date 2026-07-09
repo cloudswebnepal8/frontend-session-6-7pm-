@@ -1,0 +1,31 @@
+/* css syntax  */
+/* selector {
+    property: value;
+} */
+
+/* selector can be element selector, id selector and class selector  */
+
+/* element selector 
+ */
+/* element -> h1  */
+/* h1 {
+    color: red;
+} */
+
+
+/* id selector  */
+#heading {
+    color: rebeccapurple;
+}
+
+/* class selector   */
+.para {
+    /* color: green; */
+    /* color: rgb(red, green, blue); */
+    /* range value is 0-255  */
+    /* color: rgb(200, 100, 150); */
+    /* a value range from 0-1  */
+    /* color: rgba(200, 00, 0, 0.3); */
+    /* value range from 0-9,A-F  */
+    color: #8abc;
+}
